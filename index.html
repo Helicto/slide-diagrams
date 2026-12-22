@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Slide</title>
+<style>
+body{margin:0;background:#dfe0dc;color:#1b1b1b;font:16px/1.5 system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+main{max-width:1180px;margin:auto;padding:24px 20px 40px}
+#slide{aspect-ratio:16/9;background:#eceded}
+img{display:block;width:100%;height:auto}
+nav{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 14px}
+button{padding:11px 18px;border:2px solid #1b1b1b;background:none;color:#1b1b1b;font:inherit;font-weight:600;cursor:pointer}
+button:first-child{background:#1b1b1b;color:#fff}
+button:hover{text-decoration:underline}
+button:focus-visible{outline:3px solid #1C69A8;outline-offset:2px}
+p{margin:0;color:#444}
+</style>
+<main>
+<div id="slide"></div>
+<nav hidden><button id="pptx"></button><button id="png"></button></nav>
+<p id="note" role="status"></p>
+</main>
+<script type="module" src="app.js"></script>
+</html>
